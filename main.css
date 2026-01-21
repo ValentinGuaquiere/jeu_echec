@@ -1,0 +1,20 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game {
+    border: #a38b6f 5px solid;
+    display: grid;
+    grid-template-columns: repeat(8, 100px);
+}
+.game div {
+    height: 100px;
+}
+.black {
+    background-color: #776d5e;
+}
+.white {
+    background-color: #f6eddd;
+}
